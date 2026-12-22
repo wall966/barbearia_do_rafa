@@ -106,8 +106,8 @@ h3 { font-size: 1.2rem; font-weight: 700; }
 .header.is-scrolled { background: rgba(15, 19, 38, .92); backdrop-filter: blur(10px); box-shadow: 0 1px 0 rgba(255, 255, 255, .06); }
 .header__inner { height: 100%; display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 
-.brand { display: flex; align-items: center; gap: .7rem; text-decoration: none; }
-.brand img { width: 48px; height: 48px; }
+.brand { display: flex; align-items: center; gap: .7rem; text-decoration: none; flex-shrink: 0; }
+.brand img { width: 48px; height: 48px; flex-shrink: 0; aspect-ratio: 1; object-fit: contain; }
 .brand__name { font-family: var(--font-head); font-weight: 600; color: var(--white); text-transform: uppercase; letter-spacing: .06em; font-size: .9rem; }
 .brand__name strong { font-weight: 800; }
 
@@ -481,10 +481,28 @@ h3 { font-size: 1.2rem; font-weight: 700; }
     .link-insta { padding: .6rem 0; }
     .hero__buttons .btn { width: 100%; justify-content: center; }
     .footer img, .footer a { display: none; }   /* o Insta já está no topo e no contato */
+    .footer__inner { padding-right: 4.5rem; }   /* espaço para o botão do WhatsApp */
     .first-cut { grid-template-columns: 1fr; }
     .first-cut__photo img { min-height: 0; aspect-ratio: 4 / 3; object-position: center 20%; }
     .menu-board li { flex-direction: column; gap: .1rem; }
     .menu-board small { margin-left: 0; text-align: left; }
+}
+
+/* celulares bem estreitos (iPhone com zoom de tela, Android pequenos) */
+@media (max-width: 360px) {
+    .header__actions { gap: .3rem; }
+    .brand img { width: 40px; height: 40px; }
+    .icon-btn { width: 34px; height: 34px; }
+    .icon-btn svg { width: 17px; height: 17px; }
+    .lang__btn { min-width: 28px; padding: 0 .35rem; font-size: .7rem; }
+    .menu-toggle { width: 36px; padding: 7px; }
+}
+
+/* no toque, o efeito de hover não fica "preso" */
+@media (hover: none) {
+    .icon-btn:hover { background: rgba(255, 255, 255, .08); color: var(--white); transform: none; }
+    .btn:hover, .service:hover, .whats-float:hover { transform: none; }
+    .card:hover img { transform: none; }
 }
 
 @media (prefers-reduced-motion: reduce) {
