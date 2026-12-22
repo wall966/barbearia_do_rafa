@@ -64,7 +64,7 @@ const I18N = {
         "location.title": "Chega mais",
         "location.maps": "Ver no Google Maps",
         "whats.msg": "Olá! Vim pelo site e gostaria de agendar um horário.",
-        "whats.first": "Olá, Rafa! 👋\nVim pelo site e quero agendar o *PRIMEIRO CORTE* do meu pequeno ✂️💙\n\n👶 *Nome da criança:* \n🎂 *Idade:* \n📅 *Melhor dia/horário:* \n\nSei que é um momento especial, então queria combinar tudo com calma 😊",
+        "whats.first": "Olá, Rafa! 👋\nVim pelo site e quero agendar o PRIMEIRO CORTE do meu pequeno ✂️\n\n👶 Nome da criança: \n🎂 Idade: \n📅 Melhor dia/horário: \n\nSei que é um momento especial, então queria combinar tudo com calma 😊",
         "whats.prices": "Olá! Vim pelo site e gostaria de saber os valores dos serviços.",
     },
     en: {
@@ -119,7 +119,7 @@ const I18N = {
         "location.title": "Come by",
         "location.maps": "View on Google Maps",
         "whats.msg": "Hi! I found you through the website and would like to book an appointment.",
-        "whats.first": "Hi, Rafa! 👋\nI found you through the website and I'd like to book my little one's *FIRST HAIRCUT* ✂️💙\n\n👶 *Child's name:* \n🎂 *Age:* \n📅 *Best day/time:* \n\nI know it's a special moment, so I'd like to plan everything calmly 😊",
+        "whats.first": "Hi, Rafa! 👋\nI found you through the website and I'd like to book my little one's FIRST HAIRCUT ✂️\n\n👶 Child's name: \n🎂 Age: \n📅 Best day/time: \n\nI know it's a special moment, so I'd like to plan everything calmly 😊",
         "whats.prices": "Hi! I found you through the website and would like to know the service prices.",
     },
     es: {
@@ -174,7 +174,7 @@ const I18N = {
         "location.title": "Ven a visitarnos",
         "location.maps": "Ver en Google Maps",
         "whats.msg": "¡Hola! Te encontré por el sitio web y me gustaría reservar un turno.",
-        "whats.first": "¡Hola, Rafa! 👋\nTe encontré por el sitio web y quiero reservar el *PRIMER CORTE* de mi pequeño ✂️💙\n\n👶 *Nombre del niño/a:* \n🎂 *Edad:* \n📅 *Mejor día/horario:* \n\nSé que es un momento especial, así que quiero organizar todo con calma 😊",
+        "whats.first": "¡Hola, Rafa! 👋\nTe encontré por el sitio web y quiero reservar el PRIMER CORTE de mi pequeño ✂️\n\n👶 Nombre del niño/a: \n🎂 Edad: \n📅 Mejor día/horario: \n\nSé que es un momento especial, así que quiero organizar todo con calma 😊",
         "whats.prices": "¡Hola! Te encontré por el sitio web y me gustaría saber los precios de los servicios.",
     },
 };
